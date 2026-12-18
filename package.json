@@ -1,0 +1,28 @@
+{
+  "name": "dsh-reading-bookmark",
+  "version": "1.1.2",
+  "private": true,
+  "description": "Save, organize, and revisit marked passages inside a DeepSeek Harness conversation.",
+  "type": "module",
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.2.3-0", "node": ">=22" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-client.js",
+    "check": "node scripts/build-client.js --check && node --check index.js && node --check client.js",
+    "test": "node --test"
+  }
+}
