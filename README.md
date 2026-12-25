@@ -1,6 +1,16 @@
-# 阅读书签 · Reading bookmarks
+# 阅读书签夹 · Reading bookmarks
 
 长会话读到一半时，把当前看到的段落存进本会话的书签夹。发出新问题后，即使 DSH 跟随到了底部，也可以回到原位置。
+
+## 安装
+
+在 DeepSeek Harness 的「插件 → 添加插件」里，将 `dsh-reading-bookmark` 填入「包名或地址」，不用输入版本号。也可以填入 [GitHub 安装包直链](https://github.com/AXTUT/dsh-reading-bookmark/releases/download/v1.1.3/dsh-reading-bookmark-1.1.3.tgz)。两种方式选一种，已从 GitHub 安装的用户可继续使用原版。
+
+安装启用后，点击输入框旁的书签图标打开书签夹。
+
+[查看 npm 包](https://www.npmjs.com/package/dsh-reading-bookmark) · [发行记录](https://github.com/AXTUT/dsh-reading-bookmark/releases)
+
+## 书签操作
 
 | 操作 | 快捷键 |
 | :-- | :-- |
@@ -16,6 +26,6 @@
 
 每个会话最多 100 条。书签位置、标题摘要和备注只保存在这个客户端，不跨设备同步，也不改动会话记录。原有单条书签会保留；首次增加、编辑或删除时，当前会话迁移到多书签格式。
 
-## Compatibility and development
+## 兼容性
 
-Client-only bundle for DeepSeek Harness `0.2.2-rc.5` / `0.2.2`. It uses the Chat anchors from this release. Build with `npm run build`, then run `npm run check` and `npm test` (Node 22+). The generated Client has no dependencies beyond DSH's provided React. Install through DSH's Plugins page.
+适用 DSH `>=0.2.2-rc.5 <0.2.3-0`，Node.js 22 及以上。分发包包含运行文件，不含开发环境或测试套件。
