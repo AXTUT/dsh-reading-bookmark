@@ -4,7 +4,7 @@
 
 ## 安装
 
-在 DeepSeek Harness 的「插件 → 添加插件」里，将 `dsh-reading-bookmark` 填入「包名或地址」，不用输入版本号。也可以填入 [GitHub 安装包直链](https://github.com/AXTUT/dsh-reading-bookmark/releases/download/v1.1.3/dsh-reading-bookmark-1.1.3.tgz)。两种方式选一种，已从 GitHub 安装的用户可继续使用原版。
+在 DeepSeek Harness 的「插件 → 添加插件」里，将 `dsh-reading-bookmark` 填入「包名或地址」，不用输入版本号。也可以填入 [GitHub 安装包直链](https://github.com/AXTUT/dsh-reading-bookmark/releases/download/v1.1.4/dsh-reading-bookmark-1.1.4.tgz)。两种方式选一种。通过 npm 安装的用户可在插件详情中检查更新；旧的本地文件或固定链接不会随 npm 自动升级。
 
 安装启用后，点击输入框旁的书签图标打开书签夹。
 
@@ -28,4 +28,4 @@
 
 ## 兼容性
 
-适用 DSH `>=0.2.2-rc.5 <0.2.3-0`，Node.js 22 及以上。分发包包含运行文件，不含开发环境或测试套件。
+兼容 DSH `>=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4 <0.2.4-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0`。使用新版命令行时，Node.js 请按宿主要求选择（0.3.0 和 0.4.0 的本轮 RC 需要 `^24.22.3 || >=26.13.1`）。分发包包含运行文件，不含开发环境或测试套件。
